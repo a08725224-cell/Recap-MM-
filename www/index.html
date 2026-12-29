@@ -1,0 +1,126 @@
+html
+<!DOCTYPE html>
+<html lang="my" data-theme="dark">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+<meta name="theme-color" content="#070b14" />
+<meta name="color-scheme" content="dark light" />
+<meta name="apple-mobile-web-app-capable" content="yes" />
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+<meta name="apple-mobile-web-app-title" content="MM Recap" />
+<meta name="mobile-web-app-capable" content="yes" />
+<meta name="application-name" content="MM Recap" />
+<meta name="description" content="MM Recap — Myanmar Auto Video Recap Studio. Powered by Htang Bue." />
+<meta name="format-detection" content="telephone=no" />
+<title>MM Recap — Powered by Htang Bue</title>
+<link rel="manifest" href="manifest.json" />
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<div id="authScreen" class="auth">
+  <div class="auth-glow"></div>
+  <div class="auth-inner">
+    <div class="brand">
+      <div class="brand-logo">MM</div>
+      <h1>MM Recap</h1>
+      <p class="brand-sub">Auto Video Recap Studio</p>
+      <span class="powered">⚡ Powered by Htang Bue</span>
+    </div>
+
+    <div class="auth-card">
+      <div class="auth-tabs">
+        <button class="auth-tab active" data-tab="login">Log in</button>
+        <button class="auth-tab" data-tab="register">Register</button>
+        <span class="auth-tab-line"></span>
+      </div>
+
+      <form id="loginForm" class="auth-form active" autocomplete="on">
+        <div class="field">
+          <span class="field-ico">✉</span>
+          <input type="text" id="loginEmail" placeholder="Email or username" autocomplete="username" required />
+        </div>
+        <div class="field">
+          <span class="field-ico">🔒</span>
+          <input type="password" id="loginPass" placeholder="Password" autocomplete="current-password" required />
+          <button type="button" class="eye" data-eye="loginPass">👁</button>
+        </div>
+        <div class="auth-row">
+          <label class="check">
+            <input type="checkbox" id="remember" checked />
+            <span>Remember me</span>
+          </label>
+          <button type="button" class="link" id="forgotBtn">Forgot password?</button>
+        </div>
+        <button type="submit" class="btn primary block"><span>Sign in</span></button>
+        <p class="auth-foot">
+          I have already an account.
+          <button type="button" class="link" data-tab="register">Register</button>
+        </p>
+      </form>
+
+      <form id="registerForm" class="auth-form">
+        <div class="field">
+          <span class="field-ico">👤</span>
+          <input type="text" id="regName" placeholder="Your name" required />
+        </div>
+        <div class="field">
+          <span class="field-ico">✉</span>
+          <input type="email" id="regEmail" placeholder="Email" required />
+        </div>
+        <div class="field">
+          <span class="field-ico">🔒</span>
+          <input type="password" id="regPass" placeholder="Password (min 4)" required />
+          <button type="button" class="eye" data-eye="regPass">👁</button>
+        </div>
+        <div class="field">
+          <span class="field-ico">🔐</span>
+          <input type="password" id="regPass2" placeholder="Confirm password" required />
+        </div>
+        <button type="submit" class="btn primary block"><span>Create account</span></button>
+        <p class="auth-foot">
+          I have already an account.
+          <button type="button" class="link" data-tab="login">Log in</button>
+        </p>
+      </form>
+    </div>
+    <p class="auth-copy">© 2025 MM Recap · Htang Bue</p>
+  </div>
+</div>
+
+<div id="app" class="app hidden">
+  <header class="topbar">
+    <div class="topbar-brand">
+      <span class="logo-sm">MM</span>
+      <div>
+        <strong>MM Recap</strong>
+        <small>Powered by Htang Bue</small>
+      </div>
+    </div>
+    <div class="topbar-actions">
+      <button class="icon-btn" id="themeToggle" title="Theme">🌙</button>
+      <button class="icon-btn" id="menuBtn" title="Menu">☰</button>
+    </div>
+  </header>
+
+  <main class="views">
+    <section id="view-home" class="view active">
+      <div class="card upload-card" id="uploadCard">
+        <input type="file" id="fileInput" accept="video/*" hidden />
+        <div class="upload-inner" id="uploadDrop">
+          <div class="upload-ico">🎬</div>
+          <h3>ဗီဒီယို တင်ရန် နှိပ်ပါ</h3>
+          <p>MP4 · MOV · WebM · MKV — Auto Recap လုပ်ပေးမည်</p>
+          <button class="btn ghost" id="pickBtn">Choose Video</button>
+        </div>
+      </div>
+
+      <div class="card src-card hidden" id="srcCard">
+        <div class="src-row">
+          <div class="src-thumb">🎞</div>
+          <div class="src-meta">
+            <strong id="srcName">—</strong>
+            <span id="srcInfo">—</span>
+          </div>
+          <button class="icon-btn danger" id="srcRemove">✕</but
