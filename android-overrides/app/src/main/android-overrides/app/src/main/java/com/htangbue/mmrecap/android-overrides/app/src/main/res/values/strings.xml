@@ -1,0 +1,8 @@
+xml
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">MM Recap</string>
+    <string name="title_activity_main">MM Recap</string>
+    <string name="package_name">com.htangbue.mmrecap</string>
+    <string name="custom_url_scheme">com.htangbue.mmrecap</string>
+</resources>
